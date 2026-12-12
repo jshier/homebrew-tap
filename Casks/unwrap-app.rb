@@ -12,10 +12,12 @@ cask "unwrap-app" do
     strategy :github_latest
   end
 
+  conflicts_with cask: "unwrap"
   depends_on arch: :arm64
   depends_on macos: :golden_gate
 
   app "Unwrap.app"
+  binary "#{appdir}/Unwrap.app/Contents/Helpers/unwrap"
 
   uninstall quit: "com.jonshier.Unwrap"
 
@@ -27,11 +29,5 @@ cask "unwrap-app" do
     "~/Library/Saved Application State/com.jonshier.Unwrap.savedState",
   ]
 
-  caveats <<~EOS
-    Unwrap needs macOS 27.2 or later.
-
-    The app's Settings (Command Line) can link its built-in `unwrap` tool into /usr/local/bin; uninstall it there
-    before removing the app, or the link is left behind. To install the tool with Homebrew instead:
-      brew install --cask jshier/tap/unwrap
-  EOS
+  caveats "Unwrap needs macOS 27.2 or later. Its `unwrap` command-line tool is linked into Homebrew's bin."
 end
