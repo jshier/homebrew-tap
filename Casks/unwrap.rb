@@ -1,6 +1,6 @@
 cask "unwrap" do
-  version "1.2.0"
-  sha256 "3450261680da38b83c8155512cae79a84d99686070c7df62c65e50e6b505d560"
+  version "1.2.1"
+  sha256 "96d5e0d3af697dae4384750dbc43df4ed5e803ca33c018ba2db0d0fec25ba319"
 
   url "https://github.com/jshier/Unwrap/releases/download/v#{version}/unwrap-cli-#{version}.zip"
   name "unwrap"
