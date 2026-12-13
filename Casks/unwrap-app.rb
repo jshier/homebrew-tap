@@ -29,5 +29,5 @@ cask "unwrap-app" do
     "~/Library/Saved Application State/com.jonshier.Unwrap.savedState",
   ]
 
-  caveats "Unwrap needs macOS 27.2 or later. Its `unwrap` command-line tool is linked into Homebrew's bin."
+  caveats "Unwrap's `unwrap` command-line tool is linked into Homebrew's bin."
 end

@@ -17,6 +17,4 @@ cask "unwrap" do
   depends_on macos: :golden_gate
 
   binary "unwrap"
-
-  caveats "unwrap needs macOS 27.2 or later."
 end
