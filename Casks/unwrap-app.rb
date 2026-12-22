@@ -1,6 +1,6 @@
 cask "unwrap-app" do
-  version "1.3.2"
-  sha256 "a566ef13bfa74684f1bfc062ecfdd89963655a6afef780c4bf1a0cf921bc1695"
+  version "1.4.0"
+  sha256 "541b117449795591607eb2c9940a31582b61066728c12f05df1cf244553640a4"
 
   url "https://github.com/jshier/Unwrap/releases/download/v#{version}/Unwrap-#{version}.zip"
   name "Unwrap"
