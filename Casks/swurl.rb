@@ -1,6 +1,6 @@
 cask "swurl" do
-  version "1.0.0"
-  sha256 "b3cd20dc26d7cca257278cbe97955e5ae74cd92add50fb091ada0ad564e4d9f4"
+  version "1.0.1"
+  sha256 "9a83d712b636a0b7ec6e98272e7b00e801e800d91f57403b012ca4993ffa700d"
 
   url "https://github.com/jshier/swurl/releases/download/v#{version}/swurl-#{version}.zip"
   name "swurl"
