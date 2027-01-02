@@ -1,6 +1,6 @@
 cask "swing" do
-  version "1.0.0"
-  sha256 "40c2ca341e0e1f28d9b4dca8f001f0fdc72be5fca2f11308c512da94c020c7fe"
+  version "1.0.1"
+  sha256 "a6165554e398b4e8ac53ff6f6e4c1742f5f8d65e3c2a4c7dd0ed77fdbe7dd18e"
 
   url "https://github.com/jshier/swing/releases/download/v#{version}/swing-#{version}.zip"
   name "swing"
