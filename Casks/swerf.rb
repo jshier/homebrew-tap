@@ -1,6 +1,6 @@
 cask "swerf" do
-  version "1.0.0"
-  sha256 "b0bf12a7138dc525a4ea7c21dc54aa7384a23f36207f91019f09fc8449d04672"
+  version "1.0.1"
+  sha256 "16aa045878129205b659a7c31777c0bcbb25aed175b9ba0b343e659220251ebc"
 
   url "https://github.com/jshier/swerf/releases/download/v#{version}/swerf-#{version}.zip"
   name "swerf"
